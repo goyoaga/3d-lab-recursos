@@ -49,28 +49,7 @@ Una referencia práctica para aprender a identificar, nombrar y aplicar geometr�
 
 **[goyoaga.github.io/3d-lab-recursos](https://goyoaga.github.io/3d-lab-recursos/)**
 
-No requiere cuenta, instalación, servidor de aplicaciones ni base de datos. Para consultar la versión local, descarga el repositorio completo y abre index.html en un navegador moderno; los visores de archivos de terceros pueden bloquear JavaScript.
-
-## 🧰 Ejecutarlo en local
-
-```bash
-git clone https://github.com/goyoaga/3d-lab-recursos.git
-cd 3d-lab-recursos
-```
-
-Abre `index.html` directamente en tu navegador. No necesitas Node.js ni instalar dependencias.
-
-## 📦 Estructura y publicación
-
-```text
-3d-lab-recursos/
-├── index.html    # Interfaz, estilos, catálogo SVG y lógica JavaScript
-├── assets/
-│   └── bytehive-lab-dark.svg  # Variante aprobada, trazada desde la referencia visual
-└── README.md     # Documentación del proyecto
-```
-
-El catálogo es una aplicación estática. GitHub Pages puede servirlo directamente desde la rama `main` y la carpeta raíz `/`, sin proceso de compilación.
+Accede directamente desde el enlace anterior con tu navegador, tanto desde el móvil como desde el ordenador. No requiere registro, descarga ni instalación.
 
 ## 🧠 Herramientas y aprendizaje
 
